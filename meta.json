@@ -1,0 +1,16 @@
+{
+  "site": {
+    "name": "DOK",
+    "author": "DDD",
+    "slogan": "Широкий шаблон документации.",
+    "icon": "💼",
+    "activeTemplate": "documentation-wide",
+    "accentColor": "#158bf9",
+    "logoLetters": "D",
+    "generatedBy": "IRGEZTNE Web Studio",
+    "tokenPolicy": "provider credentials are local only and are not exported"
+  },
+  "activePageId": "page_mxym5k3u_lqlu1c",
+  "generatedAt": "2026-12-24T12:08:22.306Z",
+  "structure": "v7g3g-public-export-safe"
+}
