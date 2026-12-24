@@ -1,0 +1,23 @@
+{
+  "id": "page_mxym5k3u_lqlu1c",
+  "title": "Документация",
+  "pageName": "Документация",
+  "menuLabel": "",
+  "headline": "",
+  "slug": "index",
+  "summary": "Широкая главная документации с быстрым стартом, API-примерами и частыми вопросами.",
+  "seoTitle": "",
+  "seoDescription": "",
+  "bodyHtml": "<div class=\"docs-home-v085a\"><section class=\"docs-hero-v085a\"><div class=\"docs-hero-copy-v085a\"><span class=\"docs-eyebrow-v085a\">Шаблон документации</span><h2>Широкая база знаний для продуктов, инструментов и технических руководств.</h2><p>Чистая навигация, читаемые статьи, примеры кода, выделенные блоки, API-карточки и настоящий ритм документации.</p><div class=\"docs-hero-actions-v085a\"><a href=\"#quick-start\">Быстрый старт</a><a class=\"is-secondary\" href=\"#api\">Смотреть API</a></div></div><aside class=\"docs-code-visual-v085a\" data-template-slot=\"hero.codeVisual\" data-slot=\"hero.codeVisual\"><div class=\"docs-window-dots-v085a\"><i></i><i></i><i></i></div><pre><code>site:\n  template: documentation\n  theme: light-dark\n  locale:\n    - en\n    - ru\n\nfeatures:\n  search: true\n  codeBlocks: true\n  callouts: true</code></pre></aside></section><section id=\"quick-start\" class=\"docs-article-v085a\"><span class=\"docs-eyebrow-v085a\">Быстрый старт</span><h2>Сначала дайте читателю ответ, затем детали.</h2><p>Хорошая страница сначала объясняет, о чём она, для кого предназначена и что читатель может сделать дальше.</p><div class=\"docs-steps-v085a\"><article><span>01</span><h3>Установка</h3><p>Покажите минимальную настройку, не перегружая читателя.</p></article><article><span>02</span><h3>Настройка</h3><p>Объясните важные параметры и безопасные значения по умолчанию.</p></article><article><span>03</span><h3>Публикация</h3><p>Направьте читателя к предпросмотру, экспорту или публикации.</p></article></div></section><section class=\"docs-callout-v085a\"><strong>Документация должна быть спокойной, но не пустой.</strong><p>Широкий макет работает, когда навигация, статья, примеры и контекст видны вместе.</p></section><section id=\"api\" class=\"docs-article-v085a\"><span class=\"docs-eyebrow-v085a\">API / Справочник</span><h2>Справочные блоки должны быть структурными и быстрыми для чтения.</h2><div class=\"docs-api-grid-v085a\"><article><small>GET</small><h3>/sites</h3><p>Возвращает доступные сайты и метаданные.</p></article><article><small>POST</small><h3>/publish</h3><p>Запускает экспорт или публикацию выбранного проекта.</p></article><article><small>PATCH</small><h3>/settings</h3><p>Обновляет SEO, OpenGraph, robots и пользовательские настройки.</p></article></div><div class=\"docs-code-block-v085a\"><div><strong>Пример запроса</strong><span>JSON</span></div><pre><code>{\n  \"siteId\": \"project-docs\",\n  \"template\": \"documentation\",\n  \"locale\": \"ru\"\n}</code></pre></div></section><section id=\"faq\" class=\"docs-article-v085a\"><span class=\"docs-eyebrow-v085a\">Частые вопросы</span><h2>Ответьте на частые вопросы до того, как они станут препятствием.</h2><div class=\"docs-faq-v085a\"><details><summary>Можно ли использовать изображения?</summary><p>Да. Лучше всего подходят скриншоты продукта, примеры интерфейса, схемы и таблицы.</p></details><details><summary>Нужен ли RSS?</summary><p>Он необязателен и полезен прежде всего для журнала изменений или обновлений продукта.</p></details><details><summary>Можно ли заменить демо-контент?</summary><p>Да. Демо-контент — это отправная точка, его нужно заменить реальной документацией.</p></details></div></section></div>",
+  "status": "published",
+  "type": "home",
+  "pagePreset": "landing",
+  "inMenu": true,
+  "inFooter": false,
+  "parentId": "",
+  "order": 0,
+  "createdAt": "2026-12-22T11:21:28.074Z",
+  "updatedAt": "2026-12-24T12:08:22.157Z",
+  "__preview4SeparatedFields": true,
+  "footerGroup": "product"
+}
